@@ -1,1 +1,106 @@
 index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Meister | Cannabis Dispensary</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background-color: #121a16;
+      color: #f0f4f1;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      border-bottom: 1px solid #2a3d33;
+      padding-bottom: 20px;
+    }
+    h1 {
+      color: #d4af37;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    .age-notice {
+      background-color: #1e2d25;
+      color: #a3c2b1;
+      font-size: 0.85rem;
+      padding: 8px 14px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    .menu-card {
+      background: #1b2821;
+      padding: 18px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border-left: 4px solid #4caf50;
+    }
+    .menu-card h3 {
+      margin: 0 0 6px 0;
+      color: #ffffff;
+    }
+    .tag {
+      font-size: 0.8rem;
+      background: #2c4236;
+      color: #9be3a0;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .price {
+      font-weight: bold;
+      color: #d4af37;
+    }
+    .menu-card p {
+      margin: 6px 0 0 0;
+      color: #c2d1c8;
+      font-size: 0.95rem;
+    }
+    .contact-btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 24px;
+      background-color: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌿 THE MEISTER</h1>
+    <p>Premium Craft Cannabis &amp; Accessories</p>
+    <div class="age-notice">Strictly 18+ Only • ID Required</div>
+  </header>
+
+  <div class="menu-card">
+    <h3>Indoor Flower — House Blend <span class="tag">Hybrid</span> <span class="price">• R120 / g</span></h3>
+    <p>Smooth, aromatic indoor-grown flower with balanced relaxing effects.</p>
+  </div>
+
+  <div class="menu-card">
+    <h3>Pre-Rolled Cones (2-Pack) <span class="tag">Sativa</span> <span class="price">• R150</span></h3>
+    <p>Hand-rolled with whole flower—clean burn and uplifting daytime vibe.</p>
+  </div>
+
+  <div class="menu-card">
+    <h3>Infused Gummies (10-Pack) <span class="tag">Edibles</span> <span class="price">• R220</span></h3>
+    <p>Fruit-flavoured infused edibles, 10mg per piece.</p>
+  </div>
+
+  <div style="text-align: center;">
+    <a class="contact-btn" href="https://wa.me">Chat With Us on WhatsApp</a>
+  </div>
+
+</body>
+</html>
